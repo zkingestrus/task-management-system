@@ -1,0 +1,19 @@
+{
+  "name": "task-management-system",
+  "version": "1.0.0",
+  "description": "演示组 - 任务管理系统 - 示例用户 DEMO-001",
+  "main": "index.js",
+  "scripts": {
+    "dev": "concurrently \"npm run dev:backend\" \"npm run dev:frontend\"",
+    "dev:frontend": "cd frontend && npm run serve",
+    "dev:backend": "cd backend && npm run dev",
+    "build": "cd frontend && npm run build",
+    "install:all": "npm install && cd frontend && npm install && cd ../backend && npm install"
+  },
+  "keywords": ["vue", "nodejs", "task-management", "云计算技术应用"],
+  "author": "示例用户 - DEMO-001",
+  "license": "MIT",
+  "devDependencies": {
+    "concurrently": "^7.6.0"
+  }
+} 

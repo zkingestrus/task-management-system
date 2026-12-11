@@ -1,0 +1,22 @@
+{
+  "name": "task-management-backend",
+  "version": "1.0.0",
+  "description": "任务管理系统后端服务 - 示例用户 DEMO-001",
+  "main": "app.js",
+  "author": "示例用户 - DEMO-001",
+  "scripts": {
+    "start": "node app.js",
+    "dev": "nodemon app.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "cors": "^2.8.5",
+    "body-parser": "^1.20.2",
+    "uuid": "^9.0.0"
+  },
+  "devDependencies": {
+    "nodemon": "^2.0.22"
+  },
+  "keywords": ["nodejs", "express", "task-management", "云计算技术应用"],
+  "license": "MIT"
+} 
